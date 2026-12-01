@@ -129,7 +129,8 @@ Jupyter 启动后会在终端显示本地网址。在浏览器打开它，选择
 
 <a id="labs"></a>
 ## 4. 番外期·项目实操---- A股多因子量化选股与回测开发
-
+# 项目地址：https://github.com/ThreshoLdnnis/QuantitativeTeamProject1.git
+从零到一搭建 A 股多因子选股与回测系统。环境准备与 19 步完整教程，配套 Notebook、代码、公式、图表及复现实验。【Python · SQLite · 因子研究 · 组合回测】
 专题课与 Notebook 相互补充，按顺序学习可以走通研究流程。<strong>请保留完整仓库结构：</strong> 第四、第五讲的实验会导入第三讲代码。
 
 | 讲次 | 阅读材料 | 实操与预期成果 |
